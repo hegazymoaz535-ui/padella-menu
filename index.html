@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padella | القائمة الكاملة المصححة</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;1,700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #0c0c0c;
+            color: #d1d1d1;
+        }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .gold-text { color: #c5a059; }
+        .gold-bg { background-color: #c5a059; }
+        .gold-border { border-color: #c5a059; }
+
+        .menu-section {
+            background: #161616;
+            border: 1px solid #222;
+            border-radius: 20px;
+            overflow: hidden;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        .section-header {
+            background: linear-gradient(135deg, #c5a059, #8e6d2e);
+            color: white;
+            padding: 1.25rem 2rem;
+            font-size: 1.6rem;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .item-card {
+            padding: 1.5rem 2rem;
+            border-bottom: 1px solid #222;
+            transition: 0.3s ease;
+        }
+        .item-card:last-child { border-bottom: none; }
+        .item-card:hover { background: #1f1f1f; }
+
+        .price-tag {
+            font-family: 'serif';
+            font-weight: bold;
+            color: #c5a059;
+            font-size: 1.3rem;
+            white-space: nowrap;
+        }
+
+        .category-nav {
+            display: flex;
+            gap: 1rem;
+            overflow-x: auto;
+            padding: 1rem 0;
+            scrollbar-width: none;
+        }
+        .category-nav::-webkit-scrollbar { display: none; }
+        
+        .nav-link {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            color: #888;
+            padding: 0.6rem 1.5rem;
+            border-radius: 50px;
+            white-space: nowrap;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        .nav-link:hover { border-color: #c5a059; color: #c5a059; }
+
+        .badge-new {
+            background: #ce2b37;
+            color: white;
+            font-size: 0.7rem;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="relative h-64 md:h-80 flex items-center justify-center text-center overflow-hidden">
+        <div class="absolute inset-0 bg-black/70 z-10"></div>
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=1500&auto=format&fit=crop" class="absolute inset-0 w-full h-full object-cover" alt="Padella Background">
+        <div class="relative z-20 px-4">
+            <h1 class="text-6xl md:text-7xl font-serif gold-text mb-2 font-bold">PADELLA</h1>
+            <div class="h-1 w-24 gold-bg mx-auto mb-4"></div>
+            <p class="text-white text-lg font-light tracking-[0.3em] uppercase">Italian Cuisine • مصر</p>
+        </div>
+    </header>
+
+    <!-- Category Nav -->
+    <div class="sticky top-0 z-40 bg-black/90 backdrop-blur-md border-b border-white/5">
+        <div class="container mx-auto px-4">
+            <nav class="category-nav">
+                <a href="#pasta" class="nav-link">المكرونة</a>
+                <a href="#pollo" class="nav-link">الدجاج</a>
+                <a href="#pizza" class="nav-link">البيتزا</a>
+                <a href="#sandwiches" class="nav-link">السندوتشات</a>
+                <a href="#insalata" class="nav-link">السلطات</a>
+                <a href="#soft" class="nav-link">المشروبات</a>
+            </nav>
+        </div>
+    </div>
+
+    <main class="container mx-auto px-4 py-12 max-w-4xl">
+
+        <!-- 1. PASTA SECTION -->
+        <section id="pasta" class="menu-section">
+            <div class="section-header">
+                <span>PASTA | المكرونة</span>
+                <span class="text-xs uppercase tracking-widest opacity-80">Handmade Daily</span>
+            </div>
+            
+            <div class="item-card flex justify-between items-start gap-4">
+                <div class="flex-1 text-right">
+                    <h4 class="text-xl font-bold mb-1">فتشيني بولو الا فورنو | <span class="text-sm font-normal text-gray-400">Fettuccine Pollo</span></h4>
+                    <p class="text-sm text-gray-500 leading-relaxed italic">تطهى الباستا الطازجة مع شرائح الدجاج والبروكلي والفطر ويضاف لها ثلاث أنواع من الجبنة وتطهى داخل الفرن.</p>
+                </div>
+                <div class="price-tag">220</div>
+            </div>
+
+            <div class="item-card flex justify-between items-start gap-4">
+                <div class="flex-1 text-right">
+                    <h4 class="text-xl font-bold mb-1">فتشيني شيكوني الفرنو | <span class="text-sm font-normal text-gray-400">Fettuccine Cicconi</span></h4>
+                    <p class="text-sm text-gray-500 leading-relaxed italic">مزيج باديلا الخاص من الباستا مع الدجاج وصوص شيكوني الكريمي وتطهى في الفرن مع طبقة من الجبنة الغنية.</p>
+                </div>
+                <div class="price-tag">220</div>
+            </div>
+
+            <div class="item-card flex justify-between items-start gap-4">
+                <div class="flex-1 text-right">
+                    <h4 class="text-xl font-bold mb-1">فتشيني ألفريدو | <span class="text-sm font-normal text-gray-400">Fettuccine Alfredo</span></h4>
+                    <p class="text-sm text-gray-500 leading-relaxed italic">تحضر الباستا الطازجة وتطهى مع الدجاج وصوص الكريمة ويضاف لها الفطر وجبنة البارميزان.</p>
+                </div>
+                <div class="price-tag">220</div>
+            </div>
+
+            <div class="item-card flex justify-between items-start gap-4">
+                <div class="flex-1 text-right">
+                    <h4 class="text-xl font-bold mb-1">بنا أرابياتا | <span class="text-sm font-normal text-gray-400">Penna Arabiatata</span></h4>
+                    <p class="text-sm text-gray-500 leading-relaxed italic">تعد مكرونة البنا مع زيت الزيتون وصوص البومودورو والفلفل الحار ويضاف لها الجبنة.</p>
+                </div>
+                <div class="price-tag">140</div>
+            </div>
+
+            <div class="item-card flex justify-between items-start gap-4">
+                <div class="flex-1 text-right">
+                    <h4 class="text-xl font-bold mb-1">لازانيا الا فورنو | <span class="text-sm font-normal text-gray-400">Lasagna alla Forno</span></h4>
+                    <p class="text-sm text-gray-500 leading-relaxed italic">تعد شرائح الباستا الطازجة مع طبقات صوص البشاميل والبولونيز والجبنة وتطهى داخل الفرن.</p>
+                </div>
+                <div class="price-tag">220/260</div>
+            </div>
+        </section>
+
+        <!-- 2. POLLO SECTION -->
+        <section id="pollo" class="menu-section">
+            <div class="section-header">POLLO | أطباق الدجاج</div>
+            
+            <div class="item-card flex justify-between items-start gap-4">
+                <div class="flex-1 text-right">
+                    <h4 class="text-xl font-bold mb-1">دجاج الا جريليا | <span class="text-sm font-normal text-gray-400">Pollo Grillia</span></h4>
+                    <p class="text-sm text-gray-500 leading-relaxed italic">صدور الدجاج الطازجة المشوية والمتبلة بالأعشاب مع صوص البروكلي والأعشاب السويسرية.</p>
+                </div>
+                <div class="price-tag">250</div>
+            </div>
+
+            <div class="item-card flex justify-between items-start gap-4">
+                <div class="flex-1 text-right">
+                    <h4 class="text-xl font-bold mb-1">دجاج بارميجان | <span class="text-sm font-normal text-gray-400">Pollo Parmigiana</span></h4>
+                    <p class="text-sm text-gray-500 leading-relaxed italic">صدر الدجاج المقلي والمغطى بصوص البومودورو وجبنة الموتزاريللا ويقدم مع البطاطس المقلية.</p>
+                </div>
+                <div class="price-tag">250</div>
+            </div>
+
+            <div class="item-card flex justify-between items-start gap-4">
+                <div class="flex-1 text-right">
+                    <h4 class="text-xl font-bold mb-1">دجاج بولو ليموني | <span class="text-sm font-normal text-gray-400">Pollo Limone</span></h4>
+                    <p class="text-sm text-gray-500 leading-relaxed italic">صدور الدجاج المطهو بزيت الزيتون ويضاف لها الكريمة وعصير الليمون ويقدم مع البطاطس.</p>
+                </div>
+                <div class="price-tag">250</div>
+            </div>
+        </section>
+
+        <!-- 4. SANDWICHES SECTION -->
+        <section id="sandwiches" class="menu-section">
+            <div class="section-header">SANDWICH | ساندوتشات</div>
+            
+            <div class="item-card flex justify-between items-start gap-4">
+                <div class="flex-1 text-right">
+                    <h4 class="text-xl font-bold mb-1 text-white">برجر سموك بريسكيت <span class="badge-new">مميز</span></h4>
+                    <p class="text-sm text-gray-400 leading-relaxed italic">لحم البريسكيت المدخن مع البصل المكرمل وصوص الباربيكيو والبطاطس المقلية والصوص الخاص.</p>
+                </div>
+                <div class="price-tag">250</div>
+            </div>
+
+            <div class="item-card flex justify-between items-start gap-4">
+                <div class="flex-1 text-right">
+                    <h4 class="text-xl font-bold mb-1 text-white">سماش برجر دابل</h4>
+                    <p class="text-sm text-gray-400 leading-relaxed italic">خبز البطاطس شاتوه ومطحون بلحم طازج، يقدم بقطعة واحدة أو قطعتين.</p>
+                </div>
+                <div class="price-tag">185 / 245</div>
+            </div>
+
+            <div class="item-card flex justify-between items-start gap-4">
+                <div class="flex-1 text-right">
+                    <h4 class="text-xl font-bold mb-1">برجر باديلا | <span class="text-sm font-normal text-gray-400">Burger Padella</span></h4>
+                    <p class="text-sm text-gray-500 italic">برجر دجاج باديلا ويضاف إليه حلقات البصل واللحم المقدد والجبنة ويقدم مع البطاطس.</p>
+                </div>
+                <div class="price-tag">245</div>
+            </div>
+
+            <div class="item-card flex justify-between items-start gap-4">
+                <div class="flex-1 text-right">
+                    <h4 class="text-xl font-bold mb-1">زينجر باديلا | <span class="text-sm font-normal text-gray-400">Zinger Padella</span></h4>
+                    <p class="text-sm text-gray-500 italic">دجاج الزنجر المقلي المقرمش مغلف بصوص الهاني ماسترد الخاص.</p>
+                </div>
+                <div class="price-tag">220</div>
+            </div>
+
+            <div class="item-card flex justify-between items-start gap-4">
+                <div class="flex-1 text-right">
+                    <h4 class="text-xl font-bold mb-1">فيلادليفيا ساندوتش | <span class="text-sm font-normal text-gray-400">Philadelphia</span></h4>
+                    <p class="text-sm text-gray-500 italic">شرائح الدجاج والفطر والليمون والخل والبصل والفلفل ويضاف لها الجبنة وتقدم مع البطاطس.</p>
+                </div>
+                <div class="price-tag">220</div>
+            </div>
+        </section>
+
+        <!-- 3. PIZZA SECTION -->
+        <section id="pizza" class="menu-section">
+            <div class="section-header">PIZZA | البيتزا</div>
+            
+            <div class="item-card flex justify-between items-start gap-4">
+                <div class="flex-1 text-right">
+                    <h4 class="text-xl font-bold mb-1">بيتزا باديلا | <span class="text-sm font-normal text-gray-400">Padella Special</span></h4>
+                    <p class="text-sm text-gray-500 italic">تحضر بيتزا باديلا من شرائح الخضروات المشوية وصدر الدجاج.</p>
+                </div>
+                <div class="price-tag">240</div>
+            </div>
+
+            <div class="item-card flex justify-between items-start gap-4">
+                <div class="flex-1 text-right">
+                    <h4 class="text-xl font-bold mb-1">بيتزا باربيكيو | <span class="text-sm font-normal text-gray-400">B.B.Q Pizza</span></h4>
+                    <p class="text-sm text-gray-500 italic">شرائح الخضروات، صوص باربيكيو، لحم مدخن، وتقدم مع أوراق الجرجير والبارميزان.</p>
+                </div>
+                <div class="price-tag">255</div>
+            </div>
+            
+            <div class="item-card flex justify-between items-start gap-4">
+                <div class="flex-1 text-right">
+                    <h4 class="text-xl font-bold mb-1">بيتزا مرجريتا | <span class="text-sm font-normal text-gray-400">Margherita</span></h4>
+                    <p class="text-sm text-gray-500 italic">صوص بومودورو أصلي مع جبنة الموتزاريللا والريحان.</p>
+                </div>
+                <div class="price-tag">160</div>
+            </div>
+        </section>
+
+        <!-- 5. SALADS SECTION -->
+        <section id="insalata" class="menu-section">
+            <div class="section-header">INSALATA | السلطات</div>
+            <div class="item-card flex justify-between items-start gap-4">
+                <div class="flex-1 text-right">
+                    <h4 class="text-xl font-bold mb-1">سلطة روكولا | <span class="text-sm font-normal text-gray-400">Rucola</span></h4>
+                    <p class="text-sm text-gray-500">أوراق جرجير، طماطم شيري، بارميزان، صوص باديلا الخاص.</p>
+                </div>
+                <div class="price-tag">80 / 130</div>
+            </div>
+            <div class="item-card flex justify-between items-start gap-4">
+                <div class="flex-1 text-right">
+                    <h4 class="text-xl font-bold mb-1">سيزار دجاج | <span class="text-sm font-normal text-gray-400">Caesar Chicken</span></h4>
+                    <p class="text-sm text-gray-500">أوراق الخس، جبنة بارميزان، تتبيلة الشيف، شرائح دجاج مشوية وخبز توست.</p>
+                </div>
+                <div class="price-tag">80 / 130</div>
+            </div>
+        </section>
+
+        <!-- 6. DRINKS SECTION -->
+        <section id="soft" class="menu-section">
+            <div class="section-header">SOFT DRINKS | مشروبات</div>
+            <div class="grid grid-cols-1 md:grid-cols-2">
+                <div class="item-card flex justify-between">
+                    <span>مياه كبيرة</span>
+                    <span class="price-tag">20</span>
+                </div>
+                <div class="item-card flex justify-between">
+                    <span>مياه صغيرة</span>
+                    <span class="price-tag">10</span>
+                </div>
+                <div class="item-card flex justify-between">
+                    <span>موهيتو</span>
+                    <span class="price-tag">25</span>
+                </div>
+                <div class="item-card flex justify-between">
+                    <span>عصير برتقال</span>
+                    <span class="price-tag">30</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-black py-16 text-center border-t border-white/5">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-serif gold-text mb-4">PADELLA</h2>
+            <p class="text-gray-500 max-w-md mx-auto mb-8 font-light leading-relaxed">
+                التجربة الإيطالية التي تستحقها، محضرة بمواد طازجة وشغف كبير.
+            </p>
+            <div class="flex justify-center gap-8 mb-8">
+                <a href="#" class="text-gray-400 hover:text-white transition">Instagram</a>
+                <a href="#" class="text-gray-400 hover:text-white transition">Facebook</a>
+                <a href="#" class="text-gray-400 hover:text-white transition">WhatsApp</a>
+            </div>
+            <p class="text-[10px] text-gray-600 uppercase tracking-widest">© 2026 Padella Restaurant Group | القاهرة</p>
+        </div>
+    </footer>
+
+</body>
+</html>
